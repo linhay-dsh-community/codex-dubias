@@ -1,0 +1,11 @@
+{
+  "name": "codex-dubias",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dubias language-model fingerprint scoring and API detection for Codex.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.mjs"
+  }
+}

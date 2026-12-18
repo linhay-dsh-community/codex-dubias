@@ -1,0 +1,42 @@
+{
+  "name": "codex-dubias",
+  "version": "0.1.0",
+  "description": "Score Dubias number replies or run a closed-set language-model fingerprint check against a compatible API.",
+  "author": {
+    "name": "Linhay DSH Community",
+    "url": "https://github.com/linhay-dsh-community"
+  },
+  "homepage": "https://github.com/linhay-dsh-community/codex-dubias",
+  "repository": "https://github.com/linhay-dsh-community/codex-dubias",
+  "license": "MIT",
+  "keywords": [
+    "dubias",
+    "model-fingerprint",
+    "llm",
+    "detection",
+    "scoring"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Dubias Model Detector",
+    "shortDescription": "Score numeric fingerprints and compare API models",
+    "longDescription": "Use Dubias to score pasted numeric challenge replies or run a live detection round against an OpenAI Responses, OpenAI Chat Completions, Anthropic Messages, or Gemini-compatible API. Results are rankings within a closed reference bank and are not proof of model identity.",
+    "developerName": "Linhay DSH Community",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://lm.ikale.io",
+    "defaultPrompt": [
+      "Run a Dubias test on the current model",
+      "Score these Dubias numeric replies",
+      "Check this API with Dubias"
+    ],
+    "brandColor": "#62D7C7",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg",
+    "screenshots": []
+  }
+}

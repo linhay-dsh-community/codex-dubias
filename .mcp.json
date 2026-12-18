@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dubias": {
+      "command": "node",
+      "args": ["./mcp/server.mjs"],
+      "cwd": ".",
+      "env_vars": ["DUBIAS_API_KEY"],
+      "startup_timeout_sec": 30,
+      "tool_timeout_sec": 3600000
+    }
+  }
+}
